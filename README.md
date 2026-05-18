@@ -1,4 +1,4 @@
-# 👋 Hi, I’m Amir G, a Full-Stack Software Developer
+# 👋 Hi, I’m AmirG!, a Full-Stack Software Developer
 
 
 ### ✍️ Dev Quote  
