@@ -7,9 +7,9 @@
 
 
 ## 💫 About Me  
-- 🔭 Currently building: Aesthetic websites with GSAP 📈  
-- 🌱 Learning: Advanced JavaScript 
-- 🤝 Open to: Opportunities to gain industry experience  
+- 🔭 Currently building: Aesthetic websites for local businesses 📈  
+- 🌱 Learning: Redis and Cache Management
+- 🤝 Open to: Opportunities to level up as a developer
 - 💬 Ask me about: My career goals & projects  
 - 📫 Reach me at: **agholizadgha@mun.ca**  
 - ⚡ Fun fact: If your debugging is taking too long, it’s probably a typo!  
