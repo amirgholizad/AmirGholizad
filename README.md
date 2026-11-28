@@ -8,15 +8,14 @@
 
 ## 💫 About Me  
 - 🔭 Currently building: Aesthetic websites for local businesses 📈  
-- 🌱 Learning: Redis and Cache Management
-- 🤝 Open to: Opportunities to level up as a developer
-- 💬 Ask me about: My career goals & projects  
-- 📫 Reach me at: **agholizadgha@mun.ca**  
+- 🤝 Open to: Opportunities and fun projects!
+- 💬 Ask me about: My web design business. 
+- 📫 Reach me at: **a.m.gholizad@gmail.com**  
 - ⚡ Fun fact: If your debugging is taking too long, it’s probably a typo!  
 
 
 ## 🌐 Connect with Me  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue)](https://www.linkedin.com/in/amirgholizad/) [![GitHub](https://img.shields.io/badge/GitHub-black)](https://www.github.com/AmirGholizad/)  [![Website](https://img.shields.io/badge/Website-green)](https://www.amirg.dev)  [![Twitter](https://img.shields.io/badge/Twitter-black)](https://x.com/JuniorJackedDev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue)](https://www.linkedin.com/in/amirgholizad/) [![GitHub](https://img.shields.io/badge/GitHub-black)](https://www.github.com/AmirGholizad/)  [![Website](https://img.shields.io/badge/Website-green)](https://www.amirg.dev)  [![Twitter](https://img.shields.io/badge/Twitter-black)](https://x.com/MrJackedDev)
 
 
 ## 💻 Tech Stack  
